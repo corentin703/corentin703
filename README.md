@@ -10,7 +10,7 @@ Stack: Rust, C# (.NET), TypeScript, NixOS, Docker.
 ## Open source
 - [pin-oci.nix](https://github.com/corentin703/pin-oci.nix): deterministic pinning of container images for NixOS
 - [palabre.nix](https://github.com/corentin703/palabre.nix): self-hosted video conferencing for NixOS
-- [DapperCodeFirstMappings](https://github.com/corentin703/DapperCodeFirstMappings): code-first column mappings for Dapper, on NuGet
+- [DapperCodeFirstMappings](https://github.com/corentin703/DapperCodeFirstMappings): code-first column mappings for Dapper, on NuGet *(archived, no longer maintained)*
 
 ## Contributions
 - [Omega-IDE](https://github.com/Omega-Numworks/Omega-IDE): Upsilon support and Monaco upgrade
