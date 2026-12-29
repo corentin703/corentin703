@@ -17,3 +17,7 @@ Stack: Rust, C# (.NET), TypeScript, NixOS, Docker.
 - [BlazorFullCalendar](https://github.com/flipswitchingmonkey/BlazorFullCalendar): multiple instances, .NET 5 migration
 
 [cprag.fr](https://cprag.fr) · [LinkedIn](https://www.linkedin.com/in/corentin-verot/)
+
+---
+
+> *"Architecture is the art of making trade-offs without sacrificing the future."*
